@@ -1,0 +1,1 @@
+Aqui esta lo refente a la arquitectura
